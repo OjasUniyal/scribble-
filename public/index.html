@@ -1,20 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Scribble</title>
 
-    <link rel="stylesheet" href="style.css">
+    <title>Skribbl Clone</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<h1>Scribble</h1>
+    <!-- LEFT SIDEBAR -->
+    <div class="sidebar">
 
-<canvas id="board" width="900" height="600"></canvas>
+        <h2>Players</h2>
 
-<script src="/socket.io/socket.io.js"></script>
-<script src="script.js"></script>
+        <ul id="players"></ul>
 
+    </div>
+
+
+    <!-- GAME AREA -->
+    <div class="game">
+
+        <canvas
+            id="canvas"
+            width="900"
+            height="600">
+        </canvas>
+
+    </div>
+
+
+    <!-- CHAT -->
+    <div class="chat-container">
+
+        <h2>Chat</h2>
+
+        <div id="chat-box"></div>
+
+        <div class="chat-input">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Type a message..."
+            >
+
+            <button id="sendBtn">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/script.js"></script>
 </body>
+
 </html>
